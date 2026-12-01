@@ -1,16 +1,16 @@
 {
   "parent_app": {
-    "version_code": 15,
-    "version_name": "1.0.10",
+    "version_code": 17,
+    "version_name": "1.0.12",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "In-app one-tap updates with download progress and SHA-256 verification.",
-    "sha256": "8e18df30f373f0a786a18f02fb00bf9f0e6e210f05d20a9e317ec058466b18ca"
+    "changelog": "INR/USD Dodo billing + Razorpay plans, live Child Companion install status feedback, and updated Child APK v2.1.37 pin.",
+    "sha256": "88100eee85d5380317f52a7e82eb6505121c9b152c2afa0ee16aef7e63bbb0da"
   },
   "child_app": {
-    "version_code": 32,
-    "version_name": "2.1.28",
+    "version_code": 41,
+    "version_name": "2.1.37",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_auto_v3.apk",
-    "changelog": "Silent background updates via native Supabase lane, verified PackageInstaller install, installer auto-click hardening.",
-    "sha256": "74e64e6966393d1e7b3faa7796862605e8ec5093f3d527a32a65bc8258e1b503"
+    "changelog": "Fixed app launcher icon visibility on Android 10+, reliable setup launch, and verified PackageInstaller status reporting.",
+    "sha256": "805e4b605d194aeb65c23718a03316e455521b635e8f8d1991ed2d04df55d636"
   }
 }
