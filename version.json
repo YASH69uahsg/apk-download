@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 17,
-    "version_name": "1.0.12",
+    "version_code": 18,
+    "version_name": "1.0.13",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "INR/USD Dodo billing + Razorpay plans, live Child Companion install status feedback, and updated Child APK v2.1.37 pin.",
-    "sha256": "88100eee85d5380317f52a7e82eb6505121c9b152c2afa0ee16aef7e63bbb0da"
+    "changelog": "Removed local Child APK download/share flows from Parent App; Child app now installs via ParentGuard Installer while preserving pairing and Accessibility help.",
+    "sha256": "d2501c51c97aa7e4d163602ef9243f1a8e877874a00c0d0dc41a3f3a003e5c06"
   },
   "child_app": {
     "version_code": 41,
