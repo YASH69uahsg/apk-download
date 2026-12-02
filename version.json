@@ -3,8 +3,8 @@
     "version_code": 18,
     "version_name": "1.0.13",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Removed local Child APK download/share flows from Parent App; Child app now installs via ParentGuard Installer while preserving pairing and Accessibility help.",
-    "sha256": "d2501c51c97aa7e4d163602ef9243f1a8e877874a00c0d0dc41a3f3a003e5c06"
+    "changelog": "Removed local Child APK download/share flows, enforced 402 premium/trial command gates across Worker/Azure/Firestore, and fixed camera trial order.",
+    "sha256": "7fd65e997bb7ef0407c1647101566b5388da4642f0b44611651bfdeb6bbf316a"
   },
   "child_app": {
     "version_code": 41,
