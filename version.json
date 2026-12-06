@@ -1,16 +1,16 @@
-{
+﻿{
   "parent_app": {
-    "version_code": 18,
-    "version_name": "1.0.13",
+    "version_code": 19,
+    "version_name": "1.0.14",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Removed local Child APK download/share flows, enforced 402 premium/trial command gates across Worker/Azure/Firestore, and fixed camera trial order.",
-    "sha256": "7fd65e997bb7ef0407c1647101566b5388da4642f0b44611651bfdeb6bbf316a"
+    "changelog": "Enabled Phone OTP login UI, fixed language picker overflow and plan/support copy, synced GoPush/TURN v2 secret and Child APK pin.",
+    "sha256": "0a581347024980eb3e7f97a4a2c89f882e99d9f63665fbf6942a8e754760786e"
   },
   "child_app": {
-    "version_code": 41,
-    "version_name": "2.1.37",
+    "version_code": 42,
+    "version_name": "2.1.38",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_auto_v3.apk",
-    "changelog": "Fixed app launcher icon visibility on Android 10+, reliable setup launch, and verified PackageInstaller status reporting.",
-    "sha256": "805e4b605d194aeb65c23718a03316e455521b635e8f8d1991ed2d04df55d636"
+    "changelog": "Synced GoPush/TURN v2 secret, cleaned unused manifest permissions, and included latest telemetry and stealth fixes.",
+    "sha256": "3d4a42c351119ca6d45478da34427a23cb2888bb04e9b2a9b512ed490d48ff7e"
   }
 }
