@@ -4,13 +4,13 @@
     "version_name": "1.0.15",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
     "changelog": "Pinned Child Companion v2.1.39 (server-signed Cloudinary uploads) and synced fallback version.",
-    "sha256": "33ce0a98f6965cdb3f369358fca869b80ff433f84eb9f12982496434cf2ec994"
+    "sha256": "3caa3d09fa40f7ff7d92b2805453676ad99248ca421b2271ec659efc9422e560"
   },
   "child_app": {
     "version_code": 43,
     "version_name": "2.1.39",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_auto_v3.apk",
     "changelog": "Switched media uploads to server-signed Cloudinary flow and synced v2.1.39.",
-    "sha256": "66a19508fdecaf657e617c4e0bccdfe8bae2eeaa297040b646ea0c81eef07ef6"
+    "sha256": "fe89ad24527b1bc80da8d2385b7d5a18abbff3d464a7f58bd3069e57a804115f"
   }
 }
