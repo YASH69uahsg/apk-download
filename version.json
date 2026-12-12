@@ -1,16 +1,16 @@
 {
   "parent_app": {
-    "version_code": 20,
-    "version_name": "1.0.15",
+    "version_code": 21,
+    "version_name": "1.0.16",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Pinned Child Companion v2.1.39 (server-signed Cloudinary uploads) and synced fallback version.",
-    "sha256": "3caa3d09fa40f7ff7d92b2805453676ad99248ca421b2271ec659efc9422e560"
+    "changelog": "Pinned Child Companion v2.1.40 (normal build) and synced Parent App v1.0.16.",
+    "sha256": "343cfcfd8867bc5f4b67cce06ad7e15ec2f36e8380928b1f6869e28c49ceb576"
   },
   "child_app": {
-    "version_code": 43,
-    "version_name": "2.1.39",
-    "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_auto_v3.apk",
-    "changelog": "Switched media uploads to server-signed Cloudinary flow and synced v2.1.39.",
-    "sha256": "fe89ad24527b1bc80da8d2385b7d5a18abbff3d464a7f58bd3069e57a804115f"
+    "version_code": 44,
+    "version_name": "2.1.40",
+    "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
+    "changelog": "Child Companion v2.1.40 normal build with bug fixes and stability improvements.",
+    "sha256": "0adaee9efd0600834bd494effb14b3ffacbc182576a5a48d4b83f71860bf8179"
   }
 }
