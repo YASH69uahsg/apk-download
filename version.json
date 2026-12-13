@@ -1,16 +1,16 @@
 {
   "parent_app": {
-    "version_code": 26,
-    "version_name": "1.0.21",
+    "version_code": 27,
+    "version_name": "1.0.22",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Pinned Child Companion v2.1.45 (normal build) and synced Parent App v1.0.21.",
-    "sha256": "25284b5ec79bbbcb5d3aa7798fda6f36aec987f75f04f33db527dc35f3302401"
+    "changelog": "Pinned Child Companion v2.1.67 (normal build) and synced Parent App v1.0.22.",
+    "sha256": "7e6e4f00b660b3331899f4725929545dd4f4560f4639eaca8efd8211b29ef4da"
   },
   "child_app": {
-    "version_code": 70,
-    "version_name": "2.1.66",
+    "version_code": 71,
+    "version_name": "2.1.67",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.66 normal build - self-update auto-confirms across installer and Play Protect screens, only during a pending update.",
-    "sha256": "009b965ea7c9eae6a7fdc4400480e942f643b8a8f8c3d569afcbcc25389e5050"
+    "changelog": "Child Companion v2.1.67 normal build - reliable self-update prompt with honest completion, Device Owner silent install support.",
+    "sha256": "ebfee3dde3d1d96e0174e227ea98d379f149517d6b4ebc2299e606fd8d972a2d"
   }
 }
