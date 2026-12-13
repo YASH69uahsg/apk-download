@@ -7,10 +7,10 @@
     "sha256": "25284b5ec79bbbcb5d3aa7798fda6f36aec987f75f04f33db527dc35f3302401"
   },
   "child_app": {
-    "version_code": 50,
-    "version_name": "2.1.46",
+    "version_code": 51,
+    "version_name": "2.1.47",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.46 normal build - reliable self-update install flow with accessibility-assisted confirmation.",
-    "sha256": "d12711c85d22332c68c916d1c36ed18e12462e4b48ff50fc1692ff1170a0e731"
+    "changelog": "Child Companion v2.1.47 normal build - self-update confirmation reliably surfaces and auto-taps only during a pending update.",
+    "sha256": "31213d3887eadf2828b6daf86623faf2c3458a1a9abe7ee04dfa3612c8a5a6e3"
   }
 }
