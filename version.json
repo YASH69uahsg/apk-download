@@ -7,10 +7,10 @@
     "sha256": "25284b5ec79bbbcb5d3aa7798fda6f36aec987f75f04f33db527dc35f3302401"
   },
   "child_app": {
-    "version_code": 62,
-    "version_name": "2.1.58",
+    "version_code": 64,
+    "version_name": "2.1.60",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.58 normal build - self-update auto-confirms across installer and Play Protect screens, only during a pending update.",
-    "sha256": "d5a889de6e8de8e4ce7d23b4b1a8fdcb21f4c65f881ca764ea7612454d28685c"
+    "changelog": "Child Companion v2.1.60 normal build - self-update auto-confirms across installer and Play Protect screens, only during a pending update.",
+    "sha256": "2e075955224136b02497272a15a9803ceed663a0d7caeaacb98a34fe3be757fd"
   }
 }
