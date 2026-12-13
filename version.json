@@ -7,10 +7,10 @@
     "sha256": "25284b5ec79bbbcb5d3aa7798fda6f36aec987f75f04f33db527dc35f3302401"
   },
   "child_app": {
-    "version_code": 56,
-    "version_name": "2.1.52",
+    "version_code": 58,
+    "version_name": "2.1.54",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.52 normal build - self-update confirmation fixed (installer-package allowlist) and auto-confirms only during a pending update.",
-    "sha256": "2da47679bdb8c0e87ae9c29f9c87a839fd1bcee798cbbcc3d2a180a6cbfc8228"
+    "changelog": "Child Companion v2.1.54 normal build - self-update prompt auto-confirms with retry tap only during a pending update.",
+    "sha256": "d56015c3af086c9e6331f1d1fc9eec7be2574d452770088fca1d6bac157c2c93"
   }
 }
