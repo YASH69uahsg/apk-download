@@ -1,16 +1,16 @@
 {
   "parent_app": {
-    "version_code": 21,
-    "version_name": "1.0.16",
+    "version_code": 22,
+    "version_name": "1.0.17",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Pinned Child Companion v2.1.40 (normal build) and synced Parent App v1.0.16.",
-    "sha256": "343cfcfd8867bc5f4b67cce06ad7e15ec2f36e8380928b1f6869e28c49ceb576"
+    "changelog": "Pinned Child Companion v2.1.41 (normal build) and synced Parent App v1.0.17.",
+    "sha256": "d511c19ac44d57fcab5e3c5b89d805d2e6eb8d19a7bc31ce7ca68f6254c35a6c"
   },
   "child_app": {
-    "version_code": 44,
-    "version_name": "2.1.40",
+    "version_code": 45,
+    "version_name": "2.1.41",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.40 normal build with bug fixes and stability improvements.",
-    "sha256": "0adaee9efd0600834bd494effb14b3ffacbc182576a5a48d4b83f71860bf8179"
+    "changelog": "Child Companion v2.1.41 normal build - removed the optional App Notifications step; notifications stay off by default.",
+    "sha256": "99742d614a262e5c2de33e3ff2ed2a0554f1c4a1c31f1a586fc51d3efa61e88e"
   }
 }
