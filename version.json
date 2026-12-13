@@ -1,16 +1,16 @@
 {
   "parent_app": {
-    "version_code": 22,
-    "version_name": "1.0.17",
+    "version_code": 23,
+    "version_name": "1.0.18",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Pinned Child Companion v2.1.41 (normal build) and synced Parent App v1.0.17.",
-    "sha256": "d511c19ac44d57fcab5e3c5b89d805d2e6eb8d19a7bc31ce7ca68f6254c35a6c"
+    "changelog": "Pinned Child Companion v2.1.42 (normal build) and synced Parent App v1.0.18.",
+    "sha256": "d9e93e4828a2ecda5cddec844ae6bb1e12930eec32ab46d28148304b557f1a17"
   },
   "child_app": {
-    "version_code": 45,
-    "version_name": "2.1.41",
+    "version_code": 46,
+    "version_name": "2.1.42",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.41 normal build - removed the optional App Notifications step; notifications stay off by default.",
-    "sha256": "99742d614a262e5c2de33e3ff2ed2a0554f1c4a1c31f1a586fc51d3efa61e88e"
+    "changelog": "Child Companion v2.1.42 normal build - TURN credentials now use Firebase-token auth instead of a shared secret.",
+    "sha256": "b4011543d7a26f4c9eb7e00955cf5bd41f60265015a8fc0b718a984f8be23499"
   }
 }
