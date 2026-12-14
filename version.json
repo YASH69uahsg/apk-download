@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 30,
-    "version_name": "1.0.25",
+    "version_code": 31,
+    "version_name": "1.0.26",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Pinned Child Companion v2.1.70 (normal build) and synced Parent App v1.0.25 (obfuscated release).",
-    "sha256": "685a84426fd67327e49040f36e622764fa9570c24c42dac101dc51938306f9ec"
+    "changelog": "Parent App v1.0.26: EUR live-rate price display, child address from coordinates. Child unchanged v2.1.70.",
+    "sha256": "63eebe72f383e12a22fab649228612e7baa74afa301658d86c6904a6b8d54185"
   },
   "child_app": {
     "version_code": 74,
