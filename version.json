@@ -1,16 +1,16 @@
 {
   "parent_app": {
-    "version_code": 29,
-    "version_name": "1.0.24",
+    "version_code": 30,
+    "version_name": "1.0.25",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Pinned Child Companion v2.1.69 (normal build) and synced Parent App v1.0.24 with ConfigCat flag gates.",
-    "sha256": "0706f14ee7da7b7164eeb97a834b5244862d49a4baa1cdc7f9274523ce3cd927"
+    "changelog": "Pinned Child Companion v2.1.70 (normal build) and synced Parent App v1.0.25 (obfuscated release).",
+    "sha256": "685a84426fd67327e49040f36e622764fa9570c24c42dac101dc51938306f9ec"
   },
   "child_app": {
-    "version_code": 73,
-    "version_name": "2.1.69",
+    "version_code": 74,
+    "version_name": "2.1.70",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.69 normal build - ConfigCat streaming_enabled kill-switch wired, paid stream cap 30min.",
-    "sha256": "f916a3f57bbcd81570d33195354eb72fe025371ac384c799b4fe620d79fa0af7"
+    "changelog": "Child Companion v2.1.70 normal build - obfuscated release (Dart + R8), ConfigCat flags retained.",
+    "sha256": "c909c7d4f1096ab0c3a15579ab8c444d5e2db5716c832c84381f686b8b16386b"
   }
 }
