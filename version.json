@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 34,
-    "version_name": "1.0.29",
+    "version_code": 35,
+    "version_name": "1.0.30",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Parent App v1.0.29: URL Filtering, Call Blocking and Ring Siren now free for every plan; App Notifications locked to 3 Month VIP (UI + Firestore rules), obfuscated release. Child unchanged v2.1.70.",
-    "sha256": "54c67ceadd85773daf84c30c83671db566427256e5a6a74361e86258f8a268b1"
+    "changelog": "Parent App v1.0.30: support contact email updated to parentalguardupport@gmail.com, obfuscated release. Child unchanged v2.1.70.",
+    "sha256": "b626b0a7519cb398db4a8f17255c081a7b004606313b06a3ae6f6a4369f35bb7"
   },
   "child_app": {
     "version_code": 74,
