@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 33,
-    "version_name": "1.0.28",
+    "version_code": 34,
+    "version_name": "1.0.29",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Parent App v1.0.28: App Usage + per-app time limits + uninstall merged into one card; App Disguise renamed to Hide (display only), obfuscated release. Child unchanged v2.1.70.",
-    "sha256": "a18c260a8a0849a44784efead6c1f2fe0365b957f2846d6ba70e6f594a820ac9"
+    "changelog": "Parent App v1.0.29: URL Filtering, Call Blocking and Ring Siren now free for every plan; App Notifications locked to 3 Month VIP (UI + Firestore rules), obfuscated release. Child unchanged v2.1.70.",
+    "sha256": "54c67ceadd85773daf84c30c83671db566427256e5a6a74361e86258f8a268b1"
   },
   "child_app": {
     "version_code": 74,
