@@ -7,10 +7,10 @@
     "sha256": "70930b464ddbb1e5dd32dc549f446103c0038a6d48742328b1b549648d40ca08"
   },
   "child_app": {
-    "version_code": 74,
-    "version_name": "2.1.70",
+    "version_code": 75,
+    "version_name": "2.1.71",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/child_app_normal_v2.apk",
-    "changelog": "Child Companion v2.1.70 normal build - obfuscated release (Dart + R8), ConfigCat flags retained.",
-    "sha256": "c909c7d4f1096ab0c3a15579ab8c444d5e2db5716c832c84381f686b8b16386b"
+    "changelog": "Child Companion v2.1.71 normal build - obfuscated release (Dart + R8). Stream starts now wait for a real peer-connection handshake before reporting started, so failed streams refund free trial credits.",
+    "sha256": "968ef6c6a52d59056c13fb05023e4d6d39a6f3217f85720983718a83d320732e"
   }
 }
