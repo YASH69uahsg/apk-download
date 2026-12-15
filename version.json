@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 31,
-    "version_name": "1.0.26",
+    "version_code": 32,
+    "version_name": "1.0.27",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Parent App v1.0.26: EUR live-rate price display, child address from coordinates. Child unchanged v2.1.70.",
-    "sha256": "63eebe72f383e12a22fab649228612e7baa74afa301658d86c6904a6b8d54185"
+    "changelog": "Parent App v1.0.27: remote ad controls (ads_config.json), one rewarded ad = 1 hour of VIP (server-verified, once per day), obfuscated release. Child unchanged v2.1.70.",
+    "sha256": "91fd3f660dbaf7d08f198af611bf5fdc0b13f81512f9acbb44f2c90f62e852d2"
   },
   "child_app": {
     "version_code": 74,
