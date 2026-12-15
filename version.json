@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 32,
-    "version_name": "1.0.27",
+    "version_code": 33,
+    "version_name": "1.0.28",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Parent App v1.0.27: remote ad controls (ads_config.json), one rewarded ad = 1 hour of VIP (server-verified, once per day), obfuscated release. Child unchanged v2.1.70.",
-    "sha256": "91fd3f660dbaf7d08f198af611bf5fdc0b13f81512f9acbb44f2c90f62e852d2"
+    "changelog": "Parent App v1.0.28: App Usage + per-app time limits + uninstall merged into one card; App Disguise renamed to Hide (display only), obfuscated release. Child unchanged v2.1.70.",
+    "sha256": "a18c260a8a0849a44784efead6c1f2fe0365b957f2846d6ba70e6f594a820ac9"
   },
   "child_app": {
     "version_code": 74,
