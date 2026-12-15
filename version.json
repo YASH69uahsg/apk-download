@@ -1,10 +1,10 @@
 {
   "parent_app": {
-    "version_code": 35,
-    "version_name": "1.0.30",
+    "version_code": 36,
+    "version_name": "1.0.31",
     "apk_url": "https://raw.githubusercontent.com/YASH69uahsg/apk-download/main/parent-app-release.apk",
-    "changelog": "Parent App v1.0.30: support contact email updated to parentalguardupport@gmail.com, obfuscated release. Child unchanged v2.1.70.",
-    "sha256": "b626b0a7519cb398db4a8f17255c081a7b004606313b06a3ae6f6a4369f35bb7"
+    "changelog": "Parent App v1.0.31: support email reverted to yashbhardwaj627@gmail.com so user messages reach the developer inbox directly, obfuscated release. Child unchanged v2.1.70.",
+    "sha256": "70930b464ddbb1e5dd32dc549f446103c0038a6d48742328b1b549648d40ca08"
   },
   "child_app": {
     "version_code": 74,
